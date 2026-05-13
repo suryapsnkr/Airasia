@@ -1,0 +1,19 @@
+Modern distributed systems use horizontal scaling to manage increased workloads. Multiple application instances are deployed across servers to distribute traffic efficiently.
+
+Load balancers distribute incoming traffic evenly across application nodes. This prevents bottlenecks and improves system reliability during high traffic periods.
+
+Autoscaling automatically increases or decreases compute resources depending on CPU utilization and incoming traffic patterns.
+
+Caching systems such as Redis reduce database load by storing frequently accessed data in memory, improving response times significantly.
+
+Message queues like RabbitMQ and Kafka help process asynchronous workloads and prevent request overload during traffic spikes.
+
+Rate limiting protects APIs from abuse by restricting the number of requests a client can send within a defined time window.
+
+Database replication improves read scalability by distributing queries across multiple database replicas.
+
+Kubernetes orchestrates containerized applications and supports automatic recovery, scaling, and deployment strategies.
+
+Monitoring systems collect metrics, logs, and traces to identify failures and performance bottlenecks.
+
+Circuit breakers prevent cascading failures by temporarily blocking requests to unhealthy downstream services.

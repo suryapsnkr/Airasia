@@ -1,0 +1,11 @@
+
+---
+
+# .gitignore
+
+```txt
+__pycache__/
+.pytest_cache/
+venv/
+.env
+retrieval_results.json
